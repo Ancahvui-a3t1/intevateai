@@ -1,0 +1,17 @@
+# Core backend framework and ASGI server
+fastapi
+uvicorn[standard]
+
+# Database ORM and PostgreSQL driver (SQLite is built into Python)
+sqlalchemy
+psycopg[binary]
+
+# Data validation and async/test HTTP client
+pydantic
+httpx
+
+# Local .env configuration loader
+python-dotenv
+
+# Automated testing framework
+pytest
